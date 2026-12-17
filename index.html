@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>إضافة الموعد للتقويم</title>
+<style>
+  body { margin: 0; min-height: 100vh; display: flex; align-items: center; justify-content: center;
+         background: #f4f2ee; color: #212842; text-align: center;
+         font-family: -apple-system, "Segoe UI", Tahoma, sans-serif; }
+  main { padding: 32px 24px; max-width: 420px; }
+  h1 { font-size: 22px; margin: 0 0 8px; }
+  p { color: #405177; margin: 0 0 24px; font-size: 16px; line-height: 1.7; }
+  a { display: block; margin: 12px 0; padding: 14px 18px; border-radius: 12px; font-size: 17px;
+       background: #212842; color: #fff; text-decoration: none; }
+  a.alt { background: #fff; color: #212842; border: 1px solid #a0b3ca; }
+</style>
+</head>
+<body>
+<main>
+  <h1>حفل زواج محمد بن عبدالله القصيّر</h1>
+  <p>الأربعاء 28/7/1448هـ الموافق 6/1/2027م<br>جارٍ فتح التقويم…</p>
+  <a id="ios" href="wedding.ics">إضافة إلى تقويم الآيفون</a>
+  <a id="google" class="alt" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=%D8%AD%D9%81%D9%84%20%D8%B2%D9%88%D8%A7%D8%AC%20%D9%85%D8%AD%D9%85%D8%AF%20%D8%A8%D9%86%20%D8%B9%D8%A8%D8%AF%D8%A7%D9%84%D9%84%D9%87%20%D8%A7%D9%84%D9%82%D8%B5%D9%8A%D9%91%D8%B1&amp;dates=20270106%2F20270107&amp;ctz=Asia%2FRiyadh&amp;location=%D8%A7%D8%B3%D8%AA%D8%B1%D8%A7%D8%AD%D8%A9%20%D9%82%D8%B1%D8%B7%D8%A8%D8%A9%20%D9%84%D9%84%D9%85%D9%86%D8%A7%D8%B3%D8%A8%D8%A7%D8%AA&amp;details=%D9%8A%D8%AA%D8%B4%D8%B1%D9%81%20%D8%B9%D8%A8%D8%AF%D8%A7%D9%84%D9%84%D9%87%20%D8%A8%D9%86%20%D8%B9%D8%A8%D8%AF%D8%A7%D9%84%D8%B1%D8%AD%D9%85%D9%86%20%D8%A8%D9%86%20%D9%85%D8%AD%D9%85%D8%AF%20%D8%A7%D9%84%D9%82%D8%B5%D9%8A%D9%91%D8%B1%20%D8%A8%D8%AF%D8%B9%D9%88%D8%AA%D9%83%D9%85%20%D9%84%D8%B2%D9%88%D8%A7%D8%AC%20%D8%A7%D8%A8%D9%86%D9%87%20%D9%85%D8%AD%D9%85%D8%AF%20%D8%B9%D9%84%D9%89%20%D9%83%D8%B1%D9%8A%D9%85%D8%A9%20%D9%85%D8%AD%D9%85%D8%AF%20%D8%A8%D9%86%20%D8%B9%D9%84%D9%8A%20%D8%A7%D9%84%D9%85%D8%B1%D8%B4%D8%AF%0A%D8%A7%D9%84%D8%A3%D8%B1%D8%A8%D8%B9%D8%A7%D8%A1%2028%2F7%2F1448%D9%87%D9%80%20%D8%A7%D9%84%D9%85%D9%88%D8%A7%D9%81%D9%82%206%2F1%2F2027%D9%85%0A%D9%85%D9%88%D9%82%D8%B9%20%D8%A7%D9%84%D8%A7%D8%AC%D8%AA%D9%85%D8%A7%D8%B9%3A%20%D8%A7%D8%B3%D8%AA%D8%B1%D8%A7%D8%AD%D8%A9%20%D9%82%D8%B1%D8%B7%D8%A8%D8%A9%20%D9%84%D9%84%D9%85%D9%86%D8%A7%D8%B3%D8%A8%D8%A7%D8%AA%0Ahttps%3A%2F%2Fmaps.app.goo.gl%2F1xWwSdgx88VSMww59%3Fg_st%3Dawb%0A%D8%A7%D9%84%D9%82%D8%B5%D8%B1%3A%20%D9%82%D8%B5%D8%B1%20%D8%A7%D9%84%D8%B1%D8%B5%D8%A7%D9%81%D8%A9%0Ahttps%3A%2F%2Fmaps.app.goo.gl%2Fb5hMCxG3z9eRAzUJA">إضافة إلى تقويم Google (أندرويد)</a>
+</main>
+<script>
+  (function () {
+    var ua = navigator.userAgent || "";
+    var ios = /iPhone|iPad|iPod/.test(ua) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
+    var android = /Android/i.test(ua);
+    var to = ios ? document.getElementById("ios").href : android ? document.getElementById("google").href : null;
+    if (to) location.replace(to);
+  })();
+</script>
+</body>
+</html>

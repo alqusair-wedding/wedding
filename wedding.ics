@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//invitation//AR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:alqusair-wedding-20270106@invitation
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:حفل زواج محمد بن عبدالله القصيّر
+LOCATION:استراحة قرطبة للمناسبات
+DESCRIPTION:يتشرف عبدالله بن عبدالرحمن بن محمد
+  القصيّر بدعوتكم لزواج ابنه محمد على كري
+ مة محمد بن علي المرشد\nالأربعاء 28/7/1448هـ ا
+ لموافق 6/1/2027م\nموقع الاجتماع: استراحة قرط
+ بة للمناسبات\nhttps://maps.app.goo.gl/1xWwSdgx88VSMww59?g_st=aw
+ b\nالقصر: قصر الرصافة\nhttps://maps.app.goo.gl/b5hMCxG3z9eR
+ AzUJA
+URL:https://maps.app.goo.gl/1xWwSdgx88VSMww59?g_st=awb
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:غدًا: حفل زواج محمد بن عبدالله القص
+ يّر
+TRIGGER;RELATED=START:-PT8H50M
+END:VALARM
+END:VEVENT
+END:VCALENDAR
